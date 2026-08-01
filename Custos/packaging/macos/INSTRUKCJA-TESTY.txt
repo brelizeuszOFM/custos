@@ -1,0 +1,14 @@
+CUSTOS 0.8.0 — WERSJA TESTOWA DLA MACOS (APPLE SILICON)
+
+Instalacja:
+1. Przeciągnij Custos do folderu Applications.
+2. Przy pierwszym uruchomieniu kliknij ikonę programu prawym przyciskiem
+   i wybierz „Otwórz”, a następnie ponownie „Otwórz”.
+3. W kreatorze pierwszego uruchomienia wybierz język, wpisz dane testowej
+   parafii i utwórz pierwsze konto administratora.
+
+Pakiet nie zawiera bazy danych, danych parafii ani kont użytkowników.
+Wszystkie dane utworzone podczas testów są zapisywane lokalnie na Macu.
+Program nie korzysta z internetu.
+
+Prosimy nie wprowadzać prawdziwych danych osobowych do wersji testowej.

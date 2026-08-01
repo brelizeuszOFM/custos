@@ -1,0 +1,27 @@
+CUSTOS 0.8.0 — WERSJA TESTOWA DLA WINDOWS 10/11 (X64)
+
+1. Rozpakuj cały folder Custos na dysk komputera.
+2. Uruchom plik Custos.exe.
+3. Przy pierwszym uruchomieniu wybierz język, podaj dane testowej parafii
+   i utwórz konto administratora.
+
+Program działa lokalnie i nie wymaga połączenia z internetem ani instalowania .NET.
+Nie przenoś samego pliku Custos.exe — pozostałe pliki w folderze są potrzebne.
+
+DANE I KOPIE
+
+Baza jest przechowywana w:
+%LOCALAPPDATA%\RegistroParroquial\registro-parroquial.db
+
+Kopie bazy .db utworzone na macOS i Windows korzystają z tego samego formatu.
+Do przeniesienia danych użyj funkcji zapisu i odtwarzania kopii w programie.
+
+Jeżeli Windows wyświetli ostrzeżenie przy pierwszym uruchomieniu, wybierz:
+Więcej informacji → Uruchom mimo to.
+
+Pakiet nie zawiera bazy danych, danych parafii ani kont użytkowników.
+Prosimy nie wprowadzać prawdziwych danych osobowych do wersji testowej.
+
+Autor: fr. Elizeusz K. Czwerenko OFM
+www.elizeusz.com
+br.elizeusz@gmail.com

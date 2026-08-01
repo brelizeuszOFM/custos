@@ -1,0 +1,19 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{60DC8134-EBA5-43B8-BCC9-BB4BC16C2548}") = "RegistroParroquial", "src\RegistroParroquial\RegistroParroquial.csproj", "{A8FC3D39-9959-4F9C-A567-B0AE84BC68F1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A8FC3D39-9959-4F9C-A567-B0AE84BC68F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8FC3D39-9959-4F9C-A567-B0AE84BC68F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8FC3D39-9959-4F9C-A567-B0AE84BC68F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8FC3D39-9959-4F9C-A567-B0AE84BC68F1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
+
